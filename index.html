@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">Portafolio <span>web</span></h2>
+        <nav>
+            <a href="#home">Inicio</a>
+            <a href="#about">Sobre mi</a>
+            <a href="#projects">Proyectos</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="home">
+        <div class="content">
+            <h1>Oralia <span>Martínez Ramos</span></h1>
+            <h3>Lic. <span>Informática Administrativa</span></h3>
+            <p>
+                Desarrolladora web enfocada en la creación de interfaces modernas, 
+                funcionales y centradas en la experiencia del usuario. 
+                Me especializo en transformar ideas en soluciones digitales claras, atractivas y eficientes.
+            </p>
+
+            <div class="buttons">
+                <a href="CV/CV_Oralia_Ramos.pdf" download class="btn">
+                    Descargar CV
+                </a>
+                <a href="https://wa.me/4821137741?text=Hola,%20vi%20tu%20portafolio%20y%20me%20interesa%20contactarte" 
+                target="_blank" 
+                class="btn">
+                Contactar
+            </a>
+            </div>
+        </div>
+
+        <div class="image">
+            <img src="img/Imagen 1.png" alt="perfil">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="image">
+            <img src="img/Imagen 2.png" alt="perfil">
+        </div>
+
+        <div class="content">
+            <h2>Sobre <span>mi</span></h2>
+            <p>
+                Soy Licenciada en Informática Administrativa con enfoque en el 
+                desarrollo de soluciones tecnológicas orientadas a mejorar procesos 
+                y la experiencia del usuario.
+            </p>
+            <p>
+                Me especializo en el diseño y desarrollo de interfaces web funcionales, 
+                organizadas y visualmente atractivas, utilizando tecnologías como HTML, 
+                CSS y JavaScript.
+            </p>
+            <p>
+                Me caracterizo por mi pensamiento analítico, atención al detalle 
+                y compromiso con la creación de soluciones eficientes que aporten 
+                valor real a los usuarios y a las organizaciones.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+<section class="projects" id="projects">
+    <h2 class="title">Mis <span>Proyectos</span></h2>
+
+    <div class="project-container">
+
+        <!-- Proyecto 1 -->
+        <div class="project-card">
+            <img src="img/Proyecto1.png" alt="Proyecto 1">
+            <h3>BRILLIANT MINDS</h3>
+            <p>
+                Videojuego educativo desarrollado en Scratch, diseñado 
+                para apoyar el aprendizaje de niños de 6 a 9 años 
+                mediante actividades interactivas enfocadas en números, 
+                letras, colores y figuras.
+            </p>
+            <p>
+                El proyecto fue diseñado con el objetivo de facilitar el 
+                aprendizaje de forma dinámica y divertida, promoviendo la 
+                interacción y el desarrollo cognitivo en edades tempranas.
+            </p>
+            <a href="#" class="btn">Ver proyecto</a>
+        </div>
+
+        <!-- Proyecto 2 -->
+        <div class="project-card">
+            <img src="img/Proyecto2.png" alt="Proyecto 2">
+            <h3>Página Web de mi Comunidad</h3>
+            <p>
+                Sitio web informativo desarrollado para presentar contenido 
+                relevante sobre la comunidad de Cuatlamayan, con el objetivo 
+                de difundir su identidad, historia y elementos culturales.
+            </p>
+            <p>
+                El desarrollo se realizó utilizando HTML y CSS, priorizando 
+                una estructura clara, navegación sencilla y un diseño accesible 
+                para distintos tipos de usuarios.
+            </p>
+            <a href="#" class="btn">Ver proyecto</a>
+        </div>
+
+        <!-- Proyecto 3 -->
+        <div class="project-card">
+            <img src="img/Proyecto3.png" alt="Proyecto 3">
+            <h3>Zapateria "Perfect Shoes"</h3>
+            <p>
+                Sitio web desarrollado para una zapatería, enfocado en la presentación 
+                de productos de forma atractiva y organizada, facilitando la 
+                navegación y la experiencia del usuario.
+            </p>
+            <p>
+                Se implementó utilizando HTML, CSS y JavaScript, incorporando diseño 
+                responsive y elementos visuales modernos para mejorar la interacción 
+                y usabilidad del sitio.
+            </p>
+            <a href="#" class="btn">Ver proyecto</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="title">Contactar<span>me</span></h2>
+
+    <div class="contact-container">
+        
+        <!-- FORMULARIO -->
+        <form class="contact-form">
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="G-Mail">
+            <input type="text" placeholder="Número de teléfono">
+            <input type="text" placeholder="Asunto">
+        </form>
+
+        <!-- MENSAJE -->
+        <div class="contact-message">
+            <textarea placeholder="Mensaje"></textarea>
+            <button class="btn">Enviar</button>
+            <form action="mailto:oraliaramos2311@gmail.com" method="post" enctype="text/plain"></form>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="social-icons">
+    <a href="https://wa.me/4821137741" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/Oralia M Ramos" target="_blank">
+        <i class="fa-brands fa-linkedin"></i>
+    </a>
+
+    <a href="mailto:oraliaramos2311@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+    </a>
+
+    <a href="https://github.com/Oralia23" target="_blank">
+        <i class="fa-brands fa-github"></i>
+    </a>
+</div>
+
+
+    <div class="footer-links">
+        <a href="#">WhatsApp</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Correo</a>
+        <a href="#">GitHub</a>
+    </div>
+
+    <p>© 2026 Oralia Ramos | Derechos reservados</p>
+</footer>
+
+
+
+</body>
+</html>
